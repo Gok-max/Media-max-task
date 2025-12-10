@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-alexandria: "Alexandria", sans-serif;
+  --font-spectral: "Spectral", serif; 
+  --font-hipporiAntique: "Shippori Antique", sans-serif;
+
+  --color-brown: #3E2F28;
+  --color-beign: #f5f1eb
+}
+
+/* small hero-overlay helper */
+.hero-overlay {
+  background: linear-gradient(180deg, rgba(0,0,0,0.5), rgba(0,0,0,0.4));
+}
+
+/* focus outline tweak */
+:focus { outline: 3px solid rgba(255,255,255,0.12); outline-offset: 2px; }
